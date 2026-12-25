@@ -1,0 +1,22 @@
+Lemma 2.2: insertion rule, all permutations, n <= 7                           OK
+Lemma 2.3: decomposition into cycles, all permutations, n <= 7                OK
+Lemma 2.2: product formula for complete graphs, n <= 7                        OK
+Theorem 3.1: all graphs, q = 2, 1/3, -1, -5/2, n <= 6                         OK
+Theorem 3.2: all graphs, q = 0, n <= 6                                        OK
+Question 8.1: (x,q) = (1,2) and mean of iota, n <= 6                          OK
+Theorem 4.1: all graphs and all pairs of orders, n <= 5                       OK
+Corollary 4.5: 2-connected graphs, 4 <= n <= 6                                OK
+Question 8.2: no other connected graph, 4 <= n <= 6                           OK
+Question 8.2: two 4-cycles sharing a vertex, 5040 different orders            OK
+Proposition 4.6: all graphs, all consecutive pairs, n <= 5                    OK
+Example 4.7                                                                   OK
+Theorem 5.1: paths, n <= 7                                                    OK
+Theorem 5.1: cycles, n <= 7                                                   OK
+Theorem 5.2: the four limits, up to degree 30                                 OK
+Section 5: n-1 orders of the path, 4 <= n <= 8                                OK
+Theorem 6.1: noncrossing trees, five values of q                              OK
+Question 8.4: the numbers of crossing trees                                   OK
+Section 6: c_1(C_4;x) has nonreal zeros                                       OK
+Proposition 7.1: all graphs with five vertices                                OK
+
+All checks passed.

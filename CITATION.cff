@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Verification code for the paper q-Stirling numbers of ordered graphs"
+authors:
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+version: 1.0.0
+license: MIT
+abstract: "Python code that checks the statements of the paper q-Stirling numbers of ordered graphs for small graphs and produces the computational data quoted there."
+keywords:
+  - q-Stirling numbers
+  - ordered graph
+  - permutation statistics
+  - crossings
